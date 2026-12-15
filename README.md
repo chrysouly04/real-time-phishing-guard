@@ -1,16 +1,16 @@
-# 🛡️ Real-Time Phishing Guard
+# Real-Time Phishing Guard
 
 A lightweight **Manifest V3** browser extension that detects phishing attempts and suspicious websites in real time using multi-layered heuristic scoring, DOM inspection, and string-similarity algorithms.
 
 ---
 
-## 🎯 Overview
+## Overview
 
 Phishing attacks increasingly rely on visual deception, lookalike domains, and URL obfuscation to harvest user credentials. **Real-Time Phishing Guard** analyzes every webpage as it loads—evaluating URL structure, domain similarity against high-value targets, encryption status, and sensitive form inputs—to alert users before credentials are compromised.
 
 ---
 
-## 🚀 Key Detection Features
+## Key Detection Features
 
 * **Typosquatting Detection (Levenshtein Distance):** Computes the edit distance between the active root domain and a curated list of protected brands (financial institutions, cloud/tech providers, e-commerce platforms) to catch deceptive lookalikes (e.g., `paypa1.com`, `g00gle.com`, `micros0ft.com`).
 * **Subdomain Spoofing Detection:** Flags deceptive URL hierarchies where a legitimate brand name is embedded as a subdomain of an untrusted root domain (e.g., `paypal.com.account-verify.xyz`).
@@ -22,7 +22,7 @@ Phishing attacks increasingly rely on visual deception, lookalike domains, and U
 
 ---
 
-## 🧠 Architecture (Manifest V3)
+## Architecture (Manifest V3)
 
 ```text
 phishing-detector/
@@ -48,7 +48,7 @@ phishing-detector/
 
 ---
 
-## 🛠️ Installation (Developer Mode)
+## Installation (Developer Mode)
 
 1. **Clone the repository:**
    ```bash
@@ -61,7 +61,7 @@ phishing-detector/
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### 1. Real-Time On-Page Warning Banner
 ![Warning Banner](screenshots/warning-banner.png)
@@ -71,7 +71,7 @@ phishing-detector/
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * **Threat Intelligence API Integration:** Query Google Safe Browsing or PhishTank APIs for known malicious URLs.
 * **Domain Age Lookup (WHOIS/RDAP):** Flag newly registered domains (`< 30 days old`) requesting login credentials.
@@ -79,6 +79,6 @@ phishing-detector/
 
 ---
 
-## 📄 License
+## License
 
 This project is open-source and available under the [MIT License](LICENSE).
